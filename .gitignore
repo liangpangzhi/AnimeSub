@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+asr_venv/
+build_pyi/
+dist/
+dist_v*/
+dist_new/
+*.spec
+
+# Large runtime assets (download via model manager or bundle in Releases)
+models/
+llama/
+cuda/
+wheels/
+*.gguf
+*.zip
+
+# Runtime state & caches
+model_config.json
+*.log
+*.jsonl
+*.tmp
+.parts/
+.cache/
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
