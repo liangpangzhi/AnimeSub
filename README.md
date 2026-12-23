@@ -38,7 +38,7 @@ AnimeSub/
 
 ### 方式一：直接使用打包好的 exe（推荐）
 
-从 [Releases](https://github.com/liangpangzhi/AnimeSub/releases) 下载 `AnimeSub_v1.2.0_core.7z.001`（单卷 7z，约 1.3 GB，含 `AnimeSub.exe`、`_internal`、`cuda`、`llama`、双语术语表与图标；不含 15 GB 模型），用 [7-Zip](https://www.7-zip.org/) 解压后双击 `AnimeSub.exe`：
+从 [Releases](https://github.com/liangpangzhi/AnimeSub/releases) 下载全部 7 个分卷 `AnimeSub_v1.2.0_core.7z.001` ～ `.007`（合计约 1.3 GB，含 `AnimeSub.exe`、`_internal`、`cuda`、`llama`、双语术语表与图标；不含 15 GB 模型），放在同一目录后用 [7-Zip](https://www.7-zip.org/) 打开 `.001` 解压，双击 `AnimeSub.exe`：
 
 1. 首次运行点击「模型管理（导入 / 自动下载）」，下载 `asr:whisper-turbo` 与 `llm:qwen2.5-14b`（或更快的 `llm:qwen2.5-7b`），也可导入本机已有的 CT2 / GGUF 模型；
 2. 若需完全离线部署，将已有 `models/` 文件夹复制到 `AnimeSub.exe` 同目录即可；
