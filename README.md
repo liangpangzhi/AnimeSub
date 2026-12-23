@@ -38,7 +38,13 @@ AnimeSub/
 
 ### 方式一：直接使用打包好的 exe（推荐）
 
-从 Releases 下载完整离线包（`AnimeSub.exe` + `_internal` + `models` + `llama` + `cuda` + 术语表），双击 `AnimeSub.exe` 打开界面，拖入视频或文件夹，点击「开始生成字幕」即可。默认无需联网或安装 Python。
+从 [Releases](https://github.com/liangpangzhi/AnimeSub/releases) 下载 `AnimeSub_v1.2.0_core.7z.001`（单卷 7z，约 1.3 GB，含 `AnimeSub.exe`、`_internal`、`cuda`、`llama`、双语术语表与图标；不含 15 GB 模型），用 [7-Zip](https://www.7-zip.org/) 解压后双击 `AnimeSub.exe`：
+
+1. 首次运行点击「模型管理（导入 / 自动下载）」，下载 `asr:whisper-turbo` 与 `llm:qwen2.5-14b`（或更快的 `llm:qwen2.5-7b`），也可导入本机已有的 CT2 / GGUF 模型；
+2. 若需完全离线部署，将已有 `models/` 文件夹复制到 `AnimeSub.exe` 同目录即可；
+3. 在主界面拖入视频或文件夹，点击「开始生成字幕」，输出 `<视频名>.zh.srt` 到视频同目录。
+
+无需安装 Python；模型就绪后主流程完全离线。
 
 ### 方式二：从源码运行
 
